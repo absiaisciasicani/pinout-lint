@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pinout-lint"
+version = "0.1.0"
+authors = [{ name = "absiaisciasicani" }]
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+pinout-lint = "pinout_lint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pinout_lint", "pinout_lint.*"]
